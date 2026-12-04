@@ -15,7 +15,7 @@ jobs:
 
       - uses: actions/setup-java@v4
         with:
-          distrsetup-android@
+                    distribution: 'temurin'
           java-version: '25'
 
 - uses: android-actions/setup-android@v4
